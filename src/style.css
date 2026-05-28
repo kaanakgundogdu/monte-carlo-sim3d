@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #050505;
+  /* Uzay boşluğu için koyu bir renk */
+  font-family: sans-serif;
+}
+
+canvas {
+  display: block;
+}
